@@ -1,0 +1,9 @@
+name: logtest
+on: push
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          Z: ${{ secrets.ZZZ_TEST }}
+        run: echo "HELLO_WORLD len=${#Z}"
